@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060a13;
+  --foreground: #f1f5f9;
+  --surface: #0e1627;
+  --surface-elevated: #141e33;
+  --border: #1e2a42;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(16, 185, 129, 0.14), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 0%, rgba(59, 130, 246, 0.1), transparent);
+  background-attachment: fixed;
+}
