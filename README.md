@@ -1,3 +1,13 @@
+## Live Demo
+- **Frontend (Vercel):** <yahan-apna-vercel-url-paste-karo>
+- **Backend API (Render):** https://pitchside-live.onrender.com
+- **Health Check:** https://pitchside-live.onrender.com/api/health
+- **Demo Admin Login:** `admin@krikbuzz.live` / `Admin@123`
+
+---
+
+
+
 # Krikbuzz Live (`pitchside-live`)
 
 A full-stack real-time cricket match centre featuring live ball-by-ball WebSocket streaming, missed-event replay, JWT authentication with role-based access control, over predictions & leaderboards, rate-limited AI-moderated fan chat, and grounded match AI.
